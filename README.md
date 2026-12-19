@@ -1,4 +1,4 @@
-# 🎓 Aziz Academy — O'tkirov Asror
+# 🎓 Aziz Academy — Otkirov Asror
 
 **Kurs:** Dasturlash / IT
 
@@ -6,8 +6,8 @@
 
 `███████░░░░░░░░░░░░░` **36%**  (65/179 mavzu)
 
-- ⭐ Jami ball: **105826**
-- 📤 GitHubga yuborilgan topshiriqlar: **614**
+- ⭐ Jami ball: **105851**
+- 📤 GitHubga yuborilgan topshiriqlar: **615**
 
 ## 🎯 Qaysi mavzuga yetdingiz
 
@@ -60,4 +60,4 @@
 - `lms_yozma_topshiriqlari/` — yozma javoblar
 
 ---
-<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-15 14:10</sub>
+<sub>🤖 Aziz Academy · avtomatik yangilanadi · 2026-12-19 13:05</sub>
